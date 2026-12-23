@@ -180,7 +180,7 @@ The rational certificate framework produces approximations from a _specific engi
 
 For the binomial series for √k: g(N) = Θ(N), f(N) = Θ(ρ^N), so -log f(N) = Θ(N), giving μ_engine = Θ(1). This is consistent with Roth's theorem.
 
-For Gregory–Leibniz: g(N) = Θ(N), f(N) = Θ(1/N), so -log f(N) = Θ(log N), giving μ*engine = Θ(N/log N) → ∞. This reflects the \_inefficiency* of the engine, not a property of π itself.
+For Gregory–Leibniz: g(N) = Θ(N), f(N) = Θ(1/N), so -log f(N) = Θ(log N), giving μ_engine = Θ(N/log N) → ∞. This reflects the \_inefficiency_ of the engine, not a property of π itself.
 
 This observation reinforces Problem 3: the engine complexity reflects engine design, not constant nature.
 
@@ -483,7 +483,7 @@ The "cheapest engine" concept has a natural Kolmogorov complexity interpretation
 
 ## 6. What the Framework Actually Proves vs. Claims
 
-### What it proves (rigorously):
+### What it proves (rigorously)
 
 1. The Gregory-Leibniz series for π has rational certificate complexity Θ(1/ε) ✓
 2. The Nilakantha series for π has rational certificate complexity Θ(ε^(-1/2)) ✓
@@ -491,14 +491,14 @@ The "cheapest engine" concept has a natural Kolmogorov complexity interpretation
 4. The binomial series for √k has rational certificate complexity Θ(log(1/ε)) ✓
 5. These four engines are ordered by cost ✓
 
-### What it claims but does not prove:
+### What it claims but does not prove
 
 1. That π is "fundamentally harder" than √k ✗ (requires lower bounds on all engines for π)
 2. That the framework "settles" the philosophical argument ✗ (overclaim)
 3. That the classification is independent of engine choice ✗ (not shown)
 4. That the regularity condition is the "right" one ✗ (no formal justification)
 
-### What it suggests but does not develop:
+### What it suggests but does not develop
 
 1. Connection to Ko-Friedman complexity (mentioned but not formalized)
 2. The role of hypergeometric sequences as the natural engine class

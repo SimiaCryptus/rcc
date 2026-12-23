@@ -1,4 +1,4 @@
-# Brainstorming Results: Brainstorm extensions, alternative cost metrics, theoretical edge cases, and practical applications for the Rational Certificate Complexity (RCC) framework to expand its utility as a computational taxonomy of mathematical constants.
+# Brainstorming Results: Brainstorm extensions, alternative cost metrics, theoretical edge cases, and practical applications for the Rational Certificate Complexity (RCC) framework to expand its utility as a computational taxonomy of mathematical constants
 
 ## 🏆 Top Recommendation: RCC-Based Benchmark Suite for Numerical Algorithms
 
